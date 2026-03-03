@@ -1,0 +1,13 @@
+{
+  "name": "get-lang-by-ip",
+  "version": "1.0.0",
+  "description": "Get language and timezone by IP address (offline support)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node example.js"
+  },
+  "dependencies": {
+    "geoip-lite": "^1.4.7"
+  }
+}
